@@ -22,16 +22,16 @@ export default function ProjectSection() {
           </span>
         </div>
 
-        <div className="space-y-12 sm:space-y-16">
+        <div className="space-y-12]] sm:space-y-16">
           {PROJECTS.map((p) => (
-            <a key={p.id} href={p.href} className="group block text-sm sm:text-xl">
-              <div className="text-white">
-                <span className="opacity-50">&gt; </span>
+            <a key={p.id} href={p.href} className="group block text-sm sm:text-xl ">
+              <div className="text-white -translate-x-3">
+                <span className="opacity-50 text-xs">&gt; </span>
                 {p.id}_{p.name}
                 <span className="cursor opacity-0 group-hover:opacity-100">_</span>
               </div>
 
-              <div className="pl-4 sm:pl-6 mt-2 space-y-1 text-white/70">
+              <div className="sm:pl-6 mt-2 space-y-1 text-white/70">
                 <div>
                   <span className="inline-block w-20 sm:w-28 opacity-50">stack</span>
                   {p.stack}
