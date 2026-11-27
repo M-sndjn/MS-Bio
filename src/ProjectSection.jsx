@@ -3,11 +3,20 @@ import { useEffect, useState } from "react";
 const PROJECTS = [
   {
     id: "01",
-    name: "Quest_Forge",
+    name: "Quest_Forge|Concept Project|",
     stack: "react, tailwind, Vite",
     status: "live",
     href: "https://questforge-mu.vercel.app/",
   },
+    {
+    id: "02",
+    name: "Aurel|Concept Project|",
+    stack: "react, tailwind, Vite, RestAPI",
+    status: "live",
+    href: "https://aurel-beryl.vercel.app/",
+  },
+
+  
 
 ];
 
@@ -22,7 +31,7 @@ export default function ProjectSection() {
           </span>
         </div>
 
-        <div className="space-y-12]] sm:space-y-16">
+        <div className="space-y-12  sm:space-y-20">
           {PROJECTS.map((p) => (
             <a key={p.id} href={p.href} className="group block text-sm sm:text-xl ">
               <div className="text-white -translate-x-3">
@@ -31,13 +40,13 @@ export default function ProjectSection() {
                 <span className="cursor opacity-0 group-hover:opacity-100">_</span>
               </div>
 
-              <div className="sm:pl-6 mt-2 space-y-1 text-white/70">
+              <div className="sm:pl-6 mt-2 space-y-1 text-white/90">
                 <div>
-                  <span className="inline-block w-20 sm:w-28 opacity-50">stack</span>
+                  <span className="inline-block w-20 sm:w-28 text-white/70">stack</span>
                   {p.stack}
                 </div>
                 <div>
-                  <span className="inline-block w-20 sm:w-28 opacity-50">status</span>
+                  <span className="inline-block w-20 sm:w-28 text-white/70">status</span>
                   {p.status} 
                 </div>
                 <div className="text-white transition-transform duration-300 group-hover:translate-x-2">
