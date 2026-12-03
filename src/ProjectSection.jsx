@@ -1,21 +1,21 @@
 import ParallaxText from "./ParallaxText";
 import { useEffect, useState } from "react";
 const PROJECTS = [
-  {
-    id: "01",
-    name: "Quest_Forge|Concept Project|",
-    stack: "react, tailwind, Vite",
-    status: "live",
-    href: "https://questforge-mu.vercel.app/",
-  },
+
     {
-    id: "02",
+    id: "01",
     name: "Aurel|Concept Project|",
     stack: "react, tailwind, Vite, RestAPI",
     status: "live",
     href: "https://aurel-beryl.vercel.app/",
   },
-
+  {
+    id: "02",
+    name: "Quest_Forge|Concept Project|",
+    stack: "react, tailwind, Vite",
+    status: "live",
+    href: "https://questforge-mu.vercel.app/",
+  },
   
 
 ];
